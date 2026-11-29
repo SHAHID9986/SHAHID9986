@@ -74,7 +74,7 @@
 
 <p align="center">
   <b>🔥 400+ DSA Problems</b> &nbsp; | &nbsp;
-  <b>🏆 1,900+ Questions Solved Overall</b>
+  <b>🏆 2,000+ Questions Solved Overall</b>
 </p>
 
 ---
@@ -211,7 +211,7 @@ A Stack Overflow-style knowledge-sharing platform designed for question posting,
 # 🏆 Certifications & Achievements
 
 - 🥇 **400+ DSA Problems** — LeetCode & CodeChef
-- 🏆 **1,900+ Questions Solved** — Across coding platforms
+- 🏆 **2,000+ Questions Solved** — Across coding platforms
 - ☕ **Core Java Certification** — OOPs, Collections & Multithreading — INCAPP
 - 🍃 **Advanced Java / Spring Boot Certification** — INCAPP
 - 🌐 **Web Development Certification** — HTML, CSS, JavaScript & jQuery — INCAPP
