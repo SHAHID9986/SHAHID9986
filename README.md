@@ -73,7 +73,7 @@
 </p>
 
 <p align="center">
-  <b>🔥 400+ DSA Problems</b> &nbsp; | &nbsp;
+  <b>🔥 500+ DSA Problems</b> &nbsp; | &nbsp;
   <b>🏆 2,000+ Questions Solved Overall</b>
 </p>
 
@@ -210,7 +210,7 @@ A Stack Overflow-style knowledge-sharing platform designed for question posting,
 
 # 🏆 Certifications & Achievements
 
-- 🥇 **400+ DSA Problems** — LeetCode & CodeChef
+- 🥇 **500+ DSA Problems** — LeetCode & CodeChef
 - 🏆 **2,000+ Questions Solved** — Across coding platforms
 - ☕ **Core Java Certification** — OOPs, Collections & Multithreading — INCAPP
 - 🍃 **Advanced Java / Spring Boot Certification** — INCAPP
