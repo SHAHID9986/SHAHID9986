@@ -34,7 +34,7 @@
 - 🧠 Strong understanding of **Java OOPs, Collections, Multithreading & Design Patterns**
 - 🛠️ Hands-on experience with **Hibernate/JPA, MySQL, React & JavaScript**
 - 👨‍💻 Completed a **6-month Backend Developer Internship at Codules Technologies Pvt. Ltd.**
-- 🧩 Solved **400+ DSA problems on LeetCode & CodeChef**
+- 🧩 Solved **500+ DSA problems on LeetCode & CodeChef**
 - 🏆 Solved **2,000+ questions across coding platforms**
 - 🌱 Interested in building secure, scalable and real-world software systems
 
