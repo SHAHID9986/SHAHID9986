@@ -62,7 +62,7 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/Shahid_Anwar/">
-    <img src="https://img.shields.io/badge/LEETCODE-400%2B%20DSA%20PROBLEMS-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode — 400+ DSA Problems"/>
+    <img src="https://img.shields.io/badge/LEETCODE-400%2B%20DSA%20PROBLEMS-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode — 500+ DSA Problems"/>
   </a>
   <a href="https://www.codechef.com/users/jovial_bird_86">
     <img src="https://img.shields.io/badge/CODECHEF-DSA%20%26%20COMPETITIVE%20PROGRAMMING-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
